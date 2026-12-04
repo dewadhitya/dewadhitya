@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500" role="img" aria-labelledby="title description">
+  <title id="title">The Strategic Engineer</title>
+  <desc id="description">Think. Build. Refine. A phone signals a smart lock against a green and ivory striped disc.</desc>
+  <defs>
+    <pattern id="stripes" width="96" height="96" patternUnits="userSpaceOnUse" patternTransform="rotate(23)">
+      <rect width="96" height="96" fill="#4F7957"/>
+      <rect width="43" height="96" fill="#E6E8E3"/>
+      <path d="M50 0v96" stroke="#A7BE9E" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="1500" height="500" fill="#0D1117"/>
+  <path d="M1120 0H1500V500H908Z" fill="#1B3022"/>
+  <path d="M1102 0 890 500" stroke="#4F7957" stroke-width="2"/>
+
+  <!-- Wordmark and tagline -->
+  <path d="M76 77h102l-6 14H70z M187 77h12l-6 14h-12z M208 77h12l-6 14h-12z" fill="#A7BE9E"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#E6E8E3">
+    <text x="66" y="207" font-size="98" letter-spacing="-3" textLength="810" lengthAdjust="spacingAndGlyphs">THE STRATEGIC</text>
+    <text x="62" y="318" font-size="122" letter-spacing="-3" textLength="671" lengthAdjust="spacingAndGlyphs">ENGINEER</text>
+  </g>
+  <text x="69" y="417" fill="#A7BE9E" font-family="Menlo, Consolas, monospace" font-size="58">Think. Build. Refine.</text>
+
+  <!-- Striped disc and drafting marks -->
+  <g fill="none" stroke="#A7BE9E" stroke-width="2">
+    <circle cx="1210" cy="250" r="213" opacity=".55"/>
+    <path d="M1210 21v32m0 394v32M981 250h32m394 0h32M1048 88l23 23m278 278 23 23M1048 412l23-23m278-278 23-23"/>
+  </g>
+  <circle cx="1210" cy="250" r="184" fill="url(#stripes)"/>
+
+  <!-- Phone, wireless signal and lock -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-12 1101 267)">
+      <rect x="1016" y="129" width="154" height="282" rx="25" fill="#0D1117"/>
+      <rect x="1026" y="121" width="154" height="282" rx="25" fill="#E6E8E3" stroke="#0D1117" stroke-width="8"/>
+      <rect x="1038" y="133" width="130" height="258" rx="16" fill="#0D1117"/>
+      <path d="M1084 147h38m-44 229h50" stroke="#A7BE9E" stroke-width="5"/>
+      <circle cx="1103" cy="262" r="42" fill="#1B3022" stroke="#4F7957" stroke-width="3"/>
+      <path d="m1082 263 14 14 29-32" fill="none" stroke="#E6E8E3" stroke-width="8"/>
+    </g>
+    <g transform="rotate(8 1340 255)">
+      <path d="M1293 251v-59a47 47 0 0 1 94 0v30" fill="none" stroke="#0D1117" stroke-width="30"/>
+      <path d="M1293 251v-59a47 47 0 0 1 94 0v30" fill="none" stroke="#E6E8E3" stroke-width="14"/>
+      <rect x="1270" y="238" width="140" height="117" rx="18" fill="#0D1117" stroke="#0D1117" stroke-width="10"/>
+      <rect x="1276" y="242" width="128" height="105" rx="14" fill="#1B3022" stroke="#A7BE9E" stroke-width="4"/>
+      <circle cx="1340" cy="284" r="14" fill="#E6E8E3"/>
+      <path d="m1335 289-5 28h20l-5-28" fill="#E6E8E3"/>
+    </g>
+    <g fill="none">
+      <path d="M1194 229q12 15 5 33m9-50q24 29 10 61m4-78q36 42 15 89" stroke="#0D1117" stroke-width="19"/>
+      <path d="M1194 229q12 15 5 33m9-50q24 29 10 61m4-78q36 42 15 89" stroke="#E6E8E3" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

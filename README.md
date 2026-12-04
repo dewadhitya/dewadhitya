@@ -1,13 +1,29 @@
+![The Strategic Engineer. Think. Build. Refine. A phone signals a smart lock.](assets/hero-banner.svg)
+
 # Hi, I'm Dekom 👋
 
-**Dewa Komang Tri Adhitya Putra** · Bali, Indonesia
+**Software Engineer | Flutter & IoT**
 
-Since January 2020, I've built Flutter apps for Android and iOS that connect phones to smart locks. My work ranges from making Bluetooth unlocking more responsive to keeping older app versions working as backend APIs change.
+Dewa Komang Tri Adhitya Putra · Bali, Indonesia
 
-## What I work with
+Since January 2020, I've built Flutter apps for Android and iOS that connect phones to smart locks. I design how the apps interact with devices and backend services, then help ship and maintain them.
 
-- Flutter and Dart, with BLoC or Riverpod for state management
-- Native SDK integration, platform channels, Bluetooth Low Energy and NFC
-- GraphQL and REST APIs, unit and widget tests, and mobile builds with Bitrise
+## Engineering Focus
+
+- I worked with native SDK engineers to make Bluetooth unlocking more responsive. I designed and implemented the changes in Flutter.
+- I check how API changes affect people who still use older versions of the app.
+- I review mobile code weekly and make sure new features have unit or widget tests.
+
+## Technical Stack
+
+- **Mobile** — Flutter, Dart, BLoC, Riverpod
+- **Device integration** — Platform channels, Bluetooth Low Energy, NFC, MQTT
+- **APIs and delivery** — GraphQL, REST, Firebase, Bitrise
+
+## Engineering Philosophy
+
+> Understand the system. Challenge the assumptions. Engineer a better solution.
+
+## Contact
 
 I'm open to Senior Flutter Developer roles. [Connect with me on LinkedIn](https://linkedin.com/in/dewadhitya).
