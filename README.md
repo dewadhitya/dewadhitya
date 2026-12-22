@@ -10,9 +10,11 @@ Since January 2020, I've built Flutter apps for Android and iOS that connect pho
 
 ## ![](assets/icons/crosshair.svg) Engineering Focus
 
-- I worked with native SDK engineers to make Bluetooth unlocking more responsive. I designed and implemented the changes in Flutter.
-- I check how API changes affect people who still use older versions of the app.
-- I review mobile code weekly and make sure new features have unit or widget tests.
+- **Customer-driven problem solving** — I translate customer-reported issues into practical mobile solutions, from improving existing features to building dedicated tools when needed.
+- **Flutter & IoT integration** — I integrate native SDKs into Flutter applications, working with SDK engineers to improve Bluetooth performance and connection reliability.
+- **Architecture & maintainability** — I design mobile solutions that accommodate evolving device requirements while preserving backward compatibility.
+- **Developer productivity** — I build internal tools that simplify engineering and QA workflows and reduce repetitive manual work.
+- **Software quality & delivery** — I review code, maintain feature-level test coverage, manage mobile releases, and collaborate across teams to resolve production issues.
 
 ## ![](assets/icons/layers.svg) Technical Stack
 
