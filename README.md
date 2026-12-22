@@ -16,8 +16,8 @@ Since January 2020, I've built Flutter apps for Android and iOS that connect pho
 
 ## Technical Stack
 
-- **Mobile** — Flutter, Dart, BLoC, Riverpod
-- **Device integration** — Platform channels, Bluetooth Low Energy, NFC, MQTT
+- **Mobile** — Flutter, Dart, BLoC, Riverpod, Platform Channels
+- **IoT Integration** — Native SDK integration for Bluetooth Low Energy (BLE) and NFC
 - **APIs and delivery** — GraphQL, REST, Firebase, Bitrise
 
 ## Engineering Philosophy
