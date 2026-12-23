@@ -10,11 +10,11 @@ Since January 2020, I've built Flutter apps for Android and iOS that connect pho
 
 ## ![](assets/icons/crosshair.svg) Engineering Focus
 
-- **Customer-driven problem solving** — I translate customer-reported issues into practical mobile solutions, from improving existing features to building dedicated tools when needed.
-- **Flutter & IoT integration** — I integrate native SDKs into Flutter applications, working with SDK engineers to improve Bluetooth performance and connection reliability.
-- **Architecture & maintainability** — I design mobile solutions that accommodate evolving device requirements while preserving backward compatibility.
-- **Developer productivity** — I build internal tools that simplify engineering and QA workflows and reduce repetitive manual work.
-- **Software quality & delivery** — I review code, maintain feature-level test coverage, manage mobile releases, and collaborate across teams to resolve production issues.
+- **Customer-driven problem solving** — Translating customer-reported issues into practical mobile solutions, from improving existing features to building dedicated tools when needed.
+- **Flutter & IoT integration** — Integrating native SDKs into Flutter applications and collaborating with SDK engineers to improve Bluetooth performance and connection reliability.
+- **Architecture & maintainability** — Designing mobile solutions that accommodate evolving device requirements while preserving backward compatibility.
+- **Developer productivity** — Building internal tools that simplify engineering and QA workflows and reduce repetitive manual work.
+- **Software quality & delivery** — Reviewing code, maintaining feature-level test coverage, managing mobile releases, and collaborating across teams to resolve production issues.
 
 ## ![](assets/icons/layers.svg) Technical Stack
 
